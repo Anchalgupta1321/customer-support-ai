@@ -1,0 +1,11 @@
+support_ai_env/
+models/
+__pycache__/
+logs/
+*.spacy
+*.csv
+*.idx
+*.npy
+*.pkl
+.ipynb_checkpoints/
+*.pt
